@@ -455,6 +455,24 @@ MD5sum: 059def2744278086705f489efe8e1430
 SHA1: 25ef80a1d5f5a44af56ec42ad2160d4db1e343cb
 SHA256: 697db463d12244b70a7f399cc049f3e4faec9b4dd4949464983eedb188db5af2
 
+Package: com.opa334.crane
+Name: Crane
+Depends: firmware (>=11.0), mobilesubstrate, preferenceloader, com.opa334.altlist (>=1.0.5), com.opa334.libsandy (>=1.1.6), com.opa334.libundirect (>=1.1.4) | firmware (<<14.0)
+Conflicts: com.opa334.cranelite, com.opa334.crane13lite, com.opa334.crane13, com.rpgfarm.slices3, com.subdiox.slices2, com.expetelek.slices
+Description: Multiple containers for your applications!
+Maintainer: opa334
+Author: opa334
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.3.17-2
+Installed-Size: 3252
+Pre-Depends: rootless-compat(>= 0.9)
+Filename: debs/com.opa334.crane_1.3.17-2_iphoneos-arm64e.deb
+Size: 1560700
+MD5sum: da5bc6bc3e9a4e6a2bbcc9a1d9e1410c
+SHA1: 0f185c6a5acefbaeb12978b688a247f98bd5e026
+SHA256: e618d72344a765b1650b43ed6086a95b9000bae746bcb5820dd4ecdd38dad4b8
+
 Package: com.p2kdev.switchconfirm
 Name: 切换确认
 Depends: mobilesubstrate,preferenceloader,com.opa334.altlist
