@@ -201,6 +201,23 @@ MD5sum: a6e15d515c98aec87c498287626f654c
 SHA1: 703566172416323654df3c31344e350d23e5b009
 SHA256: 92a021d35e4addd4b9d623bda68ce725db20ba8dda2b2edc433c8634b8cc89a4
 
+Package: com.crctdd.memtrim
+Name: MemTrim
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Homepage: https://crctdd.github.io/repo/
+Architecture: iphoneos-arm64e
+Version: 0.1.3
+Installed-Size: 1208
+Filename: debs/com.crctdd.memtrim_0.1.3_iphoneos-arm64e.deb
+Size: 182204
+MD5sum: 6d3ab1521ab218220e156d49419e265b
+SHA1: 90ea80a264dc76af6024e66ec8be2f2d11b35ad0
+SHA256: 522e5829b1d0ff9e2d8eb701e9b09ec9cd80cd65b6fa7e110afad5f605657dfc
+
 Package: com.crctdd.sbtrim
 Name: SBTrim
 Description: 当SpringBoard的Phys占用阈值超过一定数值，自动轻量优化回收。(支持iOS 15-17)
