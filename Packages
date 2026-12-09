@@ -184,6 +184,23 @@ MD5sum: ff5474b5214367a8a9d5dd796853f4c8
 SHA1: 867684810d26bf47a051cdf68c08cb593b111d46
 SHA256: 62cceb0fd744056a193957923b665d19a983b5936d3b05a9a476d7d019817836
 
+Package: com.crctdd.dasx
+Name: DasX
+Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
+Maintainer: crctdd
+Author: crctdd
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: cn.zqbb.stopautolaunchapps
+Architecture: iphoneos-arm64e
+Version: 0.0.5
+Installed-Size: 200
+Filename: debs/com.crctdd.dasx_0.0.5_iphoneos-arm64e.deb
+Size: 6700
+MD5sum: a6e15d515c98aec87c498287626f654c
+SHA1: 703566172416323654df3c31344e350d23e5b009
+SHA256: 92a021d35e4addd4b9d623bda68ce725db20ba8dda2b2edc433c8634b8cc89a4
+
 Package: com.crctdd.sbtrim
 Name: SBTrim
 Description: 当SpringBoard的Phys占用阈值超过一定数值，自动轻量优化回收。(支持iOS 15-17)
