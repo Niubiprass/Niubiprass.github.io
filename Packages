@@ -702,6 +702,20 @@ MD5sum: cb20af0d715be02fcd4230587f7b9944
 SHA1: 7c811ca235ae2cbc3b5cbc2bbfd290a4d52b706e
 SHA256: dae191e72a68987c8e7c6ec2069d1cd118418e33af20563a6d2f539b881f65d1
 
+Package: im.mjh.appbuyer.roothide
+Name: AppBuyer (Roothide)
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Filename: debs/im.mjh.appbuyer.roothide_1.0.2_iphoneos-arm64e.deb
+Size: 1131632
+MD5sum: 2e6dcb6a28c43e59e00abe921039e264
+SHA1: bfe8a17ae13b350afd8723e91c290842fbe5074c
+SHA256: fb4e9eb722bbb96df9504d0f3715e1a3faeb3cbba676f8ecf61817a4ed9ee5a9
+
 Package: preferenceloader.top
 Description: load preferences in style
 Maintainer: ProcursusTeam <support@procurs.us>
