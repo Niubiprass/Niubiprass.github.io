@@ -446,15 +446,18 @@ Description: 显示 Minis 是否正在操作手机
 Maintainer: niubiprass
 Author: niubiprass
 Section: Tweaks
-Depends: mobilesubstrate
+Depends: mobilesubstrate, firmware (>= 15.5)
+Provides: com.niubiprass.minisight.rhythmservice (= 0.1.0)
+Conflicts: com.niubiprass.minisight.rhythmservice
+Replaces: com.niubiprass.minisight.rhythmservice
 Architecture: iphoneos-arm64e
-Version: 0.8.44
-Installed-Size: 632
-Filename: debs/com.niubiprass.minisight_0.8.44_iphoneos-arm64e.deb
-Size: 185940
-MD5sum: 07d31caa8d96bd64eb41a201b98dfdb6
-SHA1: a9483fcaf95b778d01cfb37b3db77cb4f35524db
-SHA256: 2c3d3cde4e0c0c071bac4a700ceba0a94d894ff1feda776ba229590519a03d6e
+Version: 0.8.64
+Installed-Size: 1068
+Filename: debs/com.niubiprass.minisight_0.8.64_iphoneos-arm64e.deb
+Size: 316620
+MD5sum: 05272031969c9bb95d7c74b8f359092e
+SHA1: bbe07d172c7fec28afae66fa61cbabae21ce7c65
+SHA256: cb347d05b8a2c91894a743ea874420accb216aa38756e86ae1f5dda9c57dd6a6
 
 Package: com.niubiprass.particlex
 Name: ParticleX
