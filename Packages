@@ -1,3 +1,18 @@
+Package: ai.usemagpie.app
+Name: magpie
+Version: 1.0-42
+Architecture: iphoneos-arm64e
+Description: magpie — 池化所有订阅的本地网关（后端 daemon + 前端 app + 插件运行时 bun）
+Maintainer: mycolor401
+Author: mycolor401
+Section: Utilities
+Depends: firmware (>= 15.0)
+Filename: debs/magpie-ios.deb
+Size: 59201532
+MD5sum: 314201338c0d0206bbbf81fcc5724af0
+SHA1: c20229da706c2e938c5616f8d6f9b17bbea41435
+SHA256: cd1df2920e142276db81cf7f6de056a0ba27543e03fb6b3604a9cb777efd914a
+
 Package: cn.octoforce.squidextender
 Version: 3.7.4
 Architecture: iphoneos-arm64e
