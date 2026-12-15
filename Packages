@@ -403,6 +403,22 @@ MD5sum: cbab5e46c8640fb2d41b334de6a0324c
 SHA1: e4b8db0829fd0833c73d87e15ccec8ead6ad61b5
 SHA256: c83f73a050d9ffc0c00eb6222504c89caba4c387ade43d7f15dc3efc427a772e
 
+Package: com.moxuan.bigfolder
+Name: 大文件夹
+Description: 仿安卓大文件夹：主屏幕文件夹可以设成 2×2、4×2、4×4 大小（长按文件夹选择），大文件夹里直接显示应用图标，点图标直接打开应用（只有按到的图标变暗），左右滑动翻页；要打开整个文件夹用长按菜单里的“打开文件夹”。
+Maintainer: moxuan
+Author: moxuan
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Architecture: iphoneos-arm64e
+Version: 0.3.25
+Installed-Size: 272
+Filename: debs/com.moxuan.bigfolder_0.3.25_iphoneos-arm64e.deb
+Size: 34688
+MD5sum: 0eb4e0d61af81a0d6d82609813d87688
+SHA1: e84ed2d83c95bd0d041f6a31dae8a78645e54e3e
+SHA256: 56b4c0f0a965aadfd04dfa6ca629c542c42aa230c73932f4b29c1b5ab0b47f46
+
 Package: com.moxuan.parallelx
 Name: ParallelX
 Description: ParallelX alpha455 with Crane clone-account integration and native split-screen routing.
