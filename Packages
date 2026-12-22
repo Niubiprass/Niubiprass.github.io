@@ -283,6 +283,25 @@ MD5sum: efe270eff1b58cdcdef07deb910de0f6
 SHA1: 7b5f03ee4fb17cf984843b9a30d01065a8051bd2
 SHA256: 662245aa9ae38d2edc4e1cbd89ff871fb04097c4338161868cee522f6346fa55
 
+Package: com.huami.dyyy
+Name: DYYY
+Description: 仅供学习交流，请在 24 小时内自觉删除。
+Homepage: https://github.com/huami1314/DYYY
+Section: Tweaks
+Depends: firmware (>= 5.0), mobilesubstrate
+Priority: optional
+Maintainer: huami
+Author: huami
+Icon: https://Mieing.Github.io/repo/file/TikTok.png
+Architecture: iphoneos-arm64e
+Version: 41.1.45
+Installed-Size: 6212
+Filename: debs/com.huami.dyyy_41.1.45_iphoneos-arm64e.deb
+Size: 1164094
+MD5sum: 4472097844dd0a09b8f832bd218401c7
+SHA1: 5bb0079c1ad57ac9954baf3105d7090a9d99cb41
+SHA256: 3925d207d514a4555b16d826c1a47dd96505c38dfa165ad9507e2bf1d01300d9
+
 Package: com.huayuarc.cputhermal
 Name: CPU 解除温控
 Author: 391160
