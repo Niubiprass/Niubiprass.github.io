@@ -421,22 +421,22 @@ SHA256: 56b4c0f0a965aadfd04dfa6ca629c542c42aa230c73932f4b29c1b5ab0b47f46
 
 Package: com.moxuan.parallelx
 Name: ParallelX
-Description: ParallelX alpha455 with Crane clone-account integration and native split-screen routing.
+Description: ParallelX alpha511 with Crane clone-account integration and native split-screen routing.
 Author: moxuan
 Maintainer: Niubiprass <maintainer@localhost>
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 16.0)
-Conflicts: com.niubiprass.clonex
+Conflicts: com.niubiprass.clonex, com.m4fn3.myrtle, com.moxuan.myrtleswitcherfix, com.moxuan.moxuansplit, com.moxuan.swipeback
 Replaces: com.niubiprass.clonex
 Provides: com.moxuan.parallelx
 Architecture: iphoneos-arm64e
-Version: 0.1.0~alpha455+clone0.123
-Installed-Size: 660
-Filename: debs/com.moxuan.parallelx_0.1.0~alpha455+clone0.123_iphoneos-arm64e.deb
-Size: 534546
-MD5sum: 33a3222c84239fcba6d487f2283ad4eb
-SHA1: e7c558fd374d979cb05b9aa9839e85a9ba5ed8ec
-SHA256: e600f92dd3c47f806e6e71e6d8a9eff158357033210f2f15e5048f78398c045f
+Version: 0.1.0~alpha511+clone0.133
+Installed-Size: 756
+Filename: debs/com.moxuan.parallelx_0.1.0~alpha511+clone0.133_iphoneos-arm64e.deb
+Size: 569794
+MD5sum: 9a965b525dd4b0c49094468fcf211592
+SHA1: 9706b6582f113f875ada547f98b5148b15a00a1e
+SHA256: 8ff6a607fba8eb0bd08354bf1bddc798ea1995d028e8adc403bd16d8c84db38f
 
 Package: com.moxuan1121.clipboard
 Name: clipboard
