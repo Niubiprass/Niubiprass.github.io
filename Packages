@@ -706,20 +706,20 @@ SHA1: c2268c79e8977a7ad598eff58bdb61d06276933a
 SHA256: a14be8fd652065a3657667759844f5c55a0547e596923c60734becc1c2fad6d2
 
 Package: com.wkk.systembox
-Version: 1.4-7.8
+Version: 1.5-9
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Maintainer: wkk
-Installed-Size: 1572
 Author: wkk
 Name: SystemX
 Depends: mobilesubstrate, preferenceloader
 Description: cool
-Filename: debs/com.wkk.systembox_1.4-7.8_iphoneos-arm64e.deb
-Size: 337966
-MD5sum: 2b05d1b1a16037bf7abb203690eed3ad
-SHA1: 60d9a23903a836eea6f701f55a271f062b58b953
-SHA256: 7871b6d41e86f0bda7464d5a9656a2335026a99a8ed4d2ed11e240bf026caccb
+Installed-Size: 3222
+Filename: debs/com.wkk.systembox_1.5-9_iphoneos-arm64e.deb
+Size: 1003416
+MD5sum: a64bbc96c690e3a02fc31fee2a58a6db
+SHA1: 907e973e3e3cc7796381e952b5f52f33aa312081
+SHA256: 1694b2fcd4a2c3d9696078d5c733701d9b478235b6d7c9bdde8e2c89de48a54d
 
 Package: com.xybp888.callassist15.roothiden
 Version: 2.5.1
