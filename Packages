@@ -414,13 +414,13 @@ Author: Niubiprass
 Section: Tweaks
 Depends: mobilesubstrate, preferenceloader, com.opa334.ccsupport, firmware (>= 15.5)
 Architecture: iphoneos-arm64e
-Version: 0.3.15
+Version: 0.3.16
 Installed-Size: 1080
-Filename: debs/com.local.cleanstatus_0.3.15_iphoneos-arm64e.deb
-Size: 207222
-MD5sum: cbab5e46c8640fb2d41b334de6a0324c
-SHA1: e4b8db0829fd0833c73d87e15ccec8ead6ad61b5
-SHA256: c83f73a050d9ffc0c00eb6222504c89caba4c387ade43d7f15dc3efc427a772e
+Filename: debs/com.local.cleanstatus_0.3.16_iphoneos-arm64e.deb
+Size: 207080
+MD5sum: 1dc28a8d7932fa61bbea781a4b6bc56e
+SHA1: eba6eecff1cc1cfcf84daf3509d64a9faea389b2
+SHA256: 7a10c9f4bf57bcc33fb3423f36efd2ddb69df3ceebf4fad53fd07a35be1bc9bd
 
 Package: com.moxuan.bigfolder
 Name: 大文件夹
