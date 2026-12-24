@@ -656,20 +656,21 @@ SHA256: e5a99328f6454f070460204c807e0bc39a18d44426473df16157377de8ac2e30
 
 Package: com.wkk.copylogx
 Name: CopylogX
-Description: 剪贴板增强。1.1-17 使用 1.1-9 原版二进制，已中和源锁弹窗并重新伪签名，去掉重复设置入口。
-Maintainer: wkk
-Author: wkk
+Description: 基于 wkk 的 1.2-3，本地新增普通 plist 设置备份与恢复，非官方版本。
+Maintainer: Local
+Author: wkk (original), Local (settings extension)
+X-CopylogX-Local: CopylogX-local-backup
 Section: Tweaks
 Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader
 Icon: https://s1.imagehub.cc/images/2025/12/26/29fda3e52ac78c6958ecf3b5dac18673.png
 Architecture: iphoneos-arm64e
-Installed-Size: 1769
-Version: 1.1-17
-Filename: debs/com.wkk.copylogx_1.1-17_iphoneos-arm64e.deb
-Size: 266412
-MD5sum: a0e44e2132dd3adf19ed945bd0f3b0aa
-SHA1: d16510e81b8e9bc42c63d86d4fe698316b8e94fc
-SHA256: 8b78287fb36a7d3433dde2dc2abc75e1b11c95fc84ecc32ec9c57ec1baf60ff2
+Version: 1.2-6+local.2
+Installed-Size: 1935
+Filename: debs/com.wkk.copylogx_1.2-6+local.2_iphoneos-arm64e.deb
+Size: 276894
+MD5sum: c9925996673297719291c2ae4bd2a349
+SHA1: 43664991dcfe994f0e6f6a20b6af3d95d2ef900e
+SHA256: 09486bcdb6ad66d4b4067fe06ba26c18ff35eb4f6e3597532d40e9e01a29ca3d
 
 Package: com.wkk.crane
 Version: 1.3.17
