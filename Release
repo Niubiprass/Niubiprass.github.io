@@ -8,16 +8,16 @@ Components: main
 Description: 只自用-支持穷逼 15 系统
 
 MD5Sum:
- bd01a0e7ab180eeededfc1379bf9650e 32745 Packages
- caddba536a1f5c92247506a1d7dc827a 12904 Packages.gz
- 80e41c046c5c45dad912b556d175aa74 11395 Packages.bz2
+ 2c0f1256e956301bbf23a16313810f90 32745 Packages
+ a0a2d32bcd782cbd5937537d1e72da6c 12904 Packages.gz
+ e5f17dab1f3c2c706026d19b5f3c5250 11402 Packages.bz2
 
 SHA1:
- 0d6e9dbf2a271d05ce3c809b020475835ecd43c8 32745 Packages
- bd7d0a7262d9c82d36f3cea725c72d6f24ba056a 12904 Packages.gz
- 0aa5213f02ebdcbba1e7e7933aaf6a7cd6eb0d82 11395 Packages.bz2
+ 347edccbe2664b2833ffbc68112b96d5fa7af2ed 32745 Packages
+ 282e9d77fa700d1ad70afbdcf65bb7fc165cc135 12904 Packages.gz
+ cdffeba8ab6ef9d3e7dd4b48bdb17fdc5923c29b 11402 Packages.bz2
 
 SHA256:
- d61e71732ba400b13061ef452f1b9ebcd7d368b6a680a747410c09c6aa865f20 32745 Packages
- dcab85a32b4c2a48a408a2a5b38cdb0dd6f443ae55c89309dc068c5e99e20568 12904 Packages.gz
- d93df6b469fc2e070c94f8911dd546cefaeeb0a65a3d16b9ff6a8d9eddcdfcab 11395 Packages.bz2
+ 029e73c05eb76d02b4f0f8ad1bc3414f7379e06e8453ce6265dcdb96c317abfb 32745 Packages
+ 6036416853c3c93d72b3d1a2fac4b32bfcd8fb3fdb52f53d7fd1f83758bad037 12904 Packages.gz
+ ffb997e81627a17c5acac37d3183e5b811a1d8f8eece3f6aac3fa6f1d50d6b78 11402 Packages.bz2

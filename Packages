@@ -449,13 +449,13 @@ Conflicts: com.niubiprass.clonex, com.m4fn3.myrtle, com.moxuan.myrtleswitcherfix
 Replaces: com.niubiprass.clonex
 Provides: com.moxuan.parallelx
 Architecture: iphoneos-arm64e
-Version: 0.1.0~alpha511+clone0.133
-Installed-Size: 756
-Filename: debs/com.moxuan.parallelx_0.1.0~alpha511+clone0.133_iphoneos-arm64e.deb
-Size: 569794
-MD5sum: 9a965b525dd4b0c49094468fcf211592
-SHA1: 9706b6582f113f875ada547f98b5148b15a00a1e
-SHA256: 8ff6a607fba8eb0bd08354bf1bddc798ea1995d028e8adc403bd16d8c84db38f
+Version: 0.1.0~alpha511+clone0.135
+Installed-Size: 772
+Filename: debs/com.moxuan.parallelx_0.1.0~alpha511+clone0.135_iphoneos-arm64e.deb
+Size: 574326
+MD5sum: 491561f7fc43bf70e88f3749523babd7
+SHA1: 2961e3490399b1131b738b3428d5df19381135a6
+SHA256: bc8c66a45081fc3bd3a537f8fe58449cf451350ff343b05f79423d65513969af
 
 Package: com.moxuan1121.clipboard
 Name: clipboard
